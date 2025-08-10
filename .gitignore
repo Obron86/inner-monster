@@ -1,0 +1,22 @@
+# Ігноруємо все за замовчуванням
+*
+!.gitignore
+!README.md
+!LICENSE
+
+# Включаємо весь Unity-проєкт
+!InnerMonsterCo/**
+# ...і вже в ньому відкидаємо зайве
+InnerMonsterCo/[Ll]ibrary/
+InnerMonsterCo/[Tt]emp/
+InnerMonsterCo/[Oo]bj/
+InnerMonsterCo/[Bb]uild*/
+InnerMonsterCo/[Ll]ogs/
+InnerMonsterCo/[Uu]serSettings/
+InnerMonsterCo/[Mm]emoryCaptures/
+InnerMonsterCo/*.csproj
+InnerMonsterCo/*.sln
+InnerMonsterCo/*.user
+InnerMonsterCo/*.unitypackage
+InnerMonsterCo/.DS_Store
+!InnerMonsterCo/
